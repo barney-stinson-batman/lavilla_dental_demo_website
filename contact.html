@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact — La Villa Dental Clinic, Mahboula</title>
+<meta name="description" content="Book a consultation at La Villa Dental Clinic, Mahboula, Kuwait. Call +965 6767 7526 or send a message. Sat–Thu 9am–9pm."/>
+<link rel="stylesheet" href="styles.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div><div class="pl-mark">La Villa <span>Dental</span></div><div class="pl-sub">Mahboula, Kuwait</div><div class="pl-bar"><div class="pl-fill"></div></div></div>
+</div>
+
+<div class="topstrip">
+  <div class="ts-inner">
+    <span>📍 Coastal Mareena Towers, Tower 1, Mahboula</span>
+    <span class="ts-sep">·</span>
+    <a href="tel:+96567677526">+965 6767 7526</a>
+    <div class="ts-right"><span>Sat–Thu 9am–9pm</span></div>
+  </div>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo"><span class="nl-main">La Villa Dental</span><span class="nl-sub">Specialist Prosthodontics</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nm-link">Home</a></li>
+      <li><a href="treatments.html" class="nm-link">Treatments</a></li>
+      <li><a href="doctor.html" class="nm-link">Dr. Singh</a></li>
+      <li><a href="contact.html" class="nm-link active">Contact</a></li>
+      <a href="contact.html" class="nav-btn-mobile">Book a Visit</a>
+    </ul>
+    <a href="contact.html" class="nav-btn">Book a Visit</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1 class="ph-h1 reveal-up">Book a<br/><em>Consultation.</em></h1>
+    <p class="ph-sub reveal-up d1">Call us, send a message, or visit us at Coastal Mareena Towers. We're open Saturday to Thursday and always happy to help.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="cg-form reveal-up">
+        <div class="sec-label">Get in Touch</div>
+        <h2 class="sec-h2">Tell us how<br/><em>we can help.</em></h2>
+        <p class="cg-intro">Fill in the form and our team will confirm your appointment shortly. For urgent dental concerns, please call us directly.</p>
+
+        <form class="the-form" id="contactForm" novalidate>
+          <div class="form-row-2">
+            <div class="fgroup">
+              <label for="f-name">Full Name *</label>
+              <input type="text" id="f-name" placeholder="Your full name" required/>
+              <span class="ferr" id="nameErr"></span>
+            </div>
+            <div class="fgroup">
+              <label for="f-phone">Phone Number *</label>
+              <input type="tel" id="f-phone" placeholder="+965 0000 0000" required/>
+              <span class="ferr" id="phoneErr"></span>
+            </div>
+          </div>
+          <div class="fgroup">
+            <label for="f-treatment">Treatment of Interest</label>
+            <select id="f-treatment">
+              <option value="">Select a treatment...</option>
+              <option>Dental Implants</option>
+              <option>Crowns &amp; Veneers</option>
+              <option>Root Canal Treatment</option>
+              <option>Cosmetic Whitening</option>
+              <option>Orthodontics &amp; Aligners</option>
+              <option>Pediatric Dentistry</option>
+              <option>General Checkup &amp; Cleaning</option>
+              <option>Not Sure / General Enquiry</option>
+            </select>
+          </div>
+          <div class="fgroup">
+            <label for="f-date">Preferred Day &amp; Time</label>
+            <input type="text" id="f-date" placeholder="e.g. Saturday morning, any weekday evening"/>
+          </div>
+          <div class="fgroup">
+            <label for="f-msg">Anything else to share?</label>
+            <textarea id="f-msg" rows="4" placeholder="Tell us about your concern or question — the more detail, the better we can prepare..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold btn-full" id="submitBtn">
+            <span id="btnTxt">Request Appointment →</span>
+            <span id="btnLoad" style="display:none">Sending...</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <div class="fs-check">✓</div>
+            <h3>Request received!</h3>
+            <p>Thank you for reaching out to La Villa Dental Clinic. Our team will contact you shortly to confirm your appointment time.</p>
+          </div>
+        </form>
+      </div>
+
+      <div class="cg-info reveal-right">
+        <div class="ci-label">Call Us</div>
+        <a href="tel:+96567677526" class="ci-phone">+965 6767 7526</a>
+        <div class="ci-call"><p>For urgent concerns or same-day appointment requests, calling directly is fastest.</p></div>
+
+        <div class="ci-block">
+          <div class="ci-label">Clinic Address</div>
+          <p class="ci-main">Coastal Mareena Towers<br/>Tower 1<br/>Mahboula, <strong>Kuwait</strong></p>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">Opening Hours</div>
+          <div class="ci-hours">
+            <div class="cih-row"><span>Saturday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row"><span>Sunday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row"><span>Monday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row"><span>Tuesday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row"><span>Wednesday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row"><span>Thursday</span><span>9:00am – 9:00pm</span></div>
+            <div class="cih-row closed"><span>Friday</span><span>Closed</span></div>
+          </div>
+          <div id="openStatus"></div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">Specialist</div>
+          <p class="ci-main">Dr. GaganDeep Singh<br/><strong>Specialist Prosthodontist</strong><br/>21+ years experience</p>
+        </div>
+
+        <div class="ci-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3479.0!2d48.1280!3d29.1245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf5b1234567890%3A0xabcdef1234567890!2sMahboula%2C+Kuwait!5e0!3m2!1sen!2skw!4v1"
+            width="100%" height="200"
+            style="border:0;border-radius:10px;"
+            allowfullscreen="" loading="lazy"
+            title="La Villa Dental Clinic location">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section alt" style="padding-top: 0; padding-bottom: 70px;">
+  <div class="container">
+    <div style="display:grid; grid-template-columns: repeat(3,1fr); gap: 22px;" class="reveal-up">
+      <div style="background: var(--white); border-radius: var(--r-lg); padding: 32px 28px; border: 1px solid var(--border); text-align:center;">
+        <div style="font-size:2rem; margin-bottom:14px;">📞</div>
+        <h3 style="font-family: var(--font-d); font-size: 1.2rem; color: var(--ink); margin-bottom: 8px;">Call Directly</h3>
+        <p style="font-size:.83rem; color: var(--muted); margin-bottom:16px;">Speak with our team for same-day or urgent appointment requests.</p>
+        <a href="tel:+96567677526" class="btn-ghost">+965 6767 7526</a>
+      </div>
+      <div style="background: var(--ink); border-radius: var(--r-lg); padding: 32px 28px; text-align:center;">
+        <div style="font-size:2rem; margin-bottom:14px;">📍</div>
+        <h3 style="font-family: var(--font-d); font-size: 1.2rem; color: var(--white); margin-bottom: 8px;">Visit the Clinic</h3>
+        <p style="font-size:.83rem; color: rgba(255,255,255,0.5); margin-bottom:16px;">Coastal Mareena Towers, Tower 1, Mahboula — easy parking on site.</p>
+        <a href="https://maps.google.com/?q=Coastal+Mareena+Towers+Mahboula+Kuwait" target="_blank" class="btn-gold" style="font-size:.78rem; padding:10px 20px;">Get Directions</a>
+      </div>
+      <div style="background: var(--white); border-radius: var(--r-lg); padding: 32px 28px; border: 1px solid var(--border); text-align:center;">
+        <div style="font-size:2rem; margin-bottom:14px;">📝</div>
+        <h3 style="font-family: var(--font-d); font-size: 1.2rem; color: var(--ink); margin-bottom: 8px;">Request Online</h3>
+        <p style="font-size:.83rem; color: var(--muted); margin-bottom:16px;">Use the form above and we'll confirm your slot within a day.</p>
+        <a href="#contactForm" class="btn-ghost">Use the form ↑</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="fg-brand">
+        <div class="fg-logo">La Villa <span>Dental</span></div>
+        <p>Specialist prosthodontic care in Mahboula, Kuwait — led by Dr. GaganDeep Singh, with 21+ years of experience in restorative and cosmetic dentistry.</p>
+        <div class="fg-cred">CODS Manipal · Dr. MGR Medical University</div>
+      </div>
+      <div class="fg-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="doctor.html">Dr. Singh</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="fg-col"><h4>Treatments</h4><ul><li><a href="treatments.html">Dental Implants</a></li><li><a href="treatments.html">Crowns &amp; Veneers</a></li><li><a href="treatments.html">Root Canal</a></li><li><a href="treatments.html">Whitening</a></li><li><a href="treatments.html">Orthodontics</a></li></ul></div>
+      <div class="fg-col"><h4>Contact</h4><a href="tel:+96567677526" class="fg-phone">+965 6767 7526</a><p>Coastal Mareena Towers<br/>Tower 1, Mahboula, Kuwait</p></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 La Villa Dental Clinic · Mahboula, Kuwait</span>
+      <span>Dr. GaganDeep Singh, Specialist Prosthodontist</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<style>
+  @media(max-width:768px){
+    [style*="grid-template-columns: repeat(3,1fr)"]{ grid-template-columns: 1fr !important; }
+  }
+</style>
+</body>
+</html>
